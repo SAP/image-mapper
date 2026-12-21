@@ -7,7 +7,7 @@ require (
 	github.com/onsi/ginkgo/v2 v2.39.1
 	github.com/onsi/gomega v1.47.1
 	github.com/pkg/errors v0.9.1
-	github.com/sap/admission-webhook-runtime v0.1.121
+	github.com/sap/admission-webhook-runtime v0.1.122
 	k8s.io/api v0.38.0
 	k8s.io/apimachinery v0.38.0
 	k8s.io/klog/v2 v2.140.0
