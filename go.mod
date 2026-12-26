@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/go-logr/logr v1.4.4
-	github.com/onsi/ginkgo/v2 v2.40.3
+	github.com/onsi/ginkgo/v2 v2.40.4
 	github.com/onsi/gomega v1.47.5
 	github.com/pkg/errors v0.9.1
 	github.com/sap/admission-webhook-runtime v0.1.122
